@@ -1,0 +1,23 @@
+# Core API Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart
+python-dotenv
+
+# Data Validation & Settings
+pydantic>=2.6.0
+pydantic-settings>=2.1.0
+
+# AI & Agent Frameworks
+langchain-core>=0.1.28
+langchain-ollama>=0.0.1
+langchain-chroma>=0.1.0
+langchain-huggingface>=0.0.1
+langgraph>=0.0.24
+
+# Machine Learning & Embeddings
+sentence-transformers>=2.3.1
+chromadb>=0.4.22
+
+# Database
+sqlalchemy>=2.0.25
